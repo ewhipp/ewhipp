@@ -1,5 +1,5 @@
 ### Greetings 👋
-- 🌱 I’m currently learning Terraform and Jenkins administration
+- 🌱 I’m currently diving deep into CSS animations and acquiring a MEng in Computer Science at Oregon State University.
 - 💬 Ask me about TDD and DDD.
 - 😄 Pronouns: He/Him.
 - ⚡ Fun fact: I play guitar, drums, and piano.
