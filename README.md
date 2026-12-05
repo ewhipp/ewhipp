@@ -1,5 +1,5 @@
 ### Greetings 👋
-- 🌱 I’m currently diving deep into CSS animations and acquiring a MEng in Computer Science at Oregon State University.
+- 🌱 I’m currently acquiring an MEng in Computer Science with a minor in artificial intelligence at Oregon State University.
 - 💬 Ask me about TDD and DDD.
 - 😄 Pronouns: He/Him.
 - ⚡ Fun fact: I play guitar, drums, and piano.
